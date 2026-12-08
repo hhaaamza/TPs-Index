@@ -1,0 +1,25 @@
+D1	Information retrieval systems use inverted indexes for efficient search
+D2	The vector space model represents documents and queries as vectors
+D3	Boolean retrieval uses AND OR and NOT operators
+D4	TF IDF measures the importance of terms in documents
+D5	Search engines rank documents according to their relevance
+D6	BM25 is a ranking function used in information retrieval
+D7	Neural information retrieval uses deep learning models
+D8	Dense retrieval represents queries and documents using embeddings
+D9	Vector databases support similarity search over embeddings
+D10	Search engines use inverted indexes to retrieve documents efficiently
+D11	Inverted indexes map terms to postings lists containing document identifiers
+D12	Cosine similarity measures the angle between two document vectors
+D13	TF IDF weighting combines term frequency and inverse document frequency
+D14	Ranking algorithms sort retrieved documents by relevance score
+D15	Embeddings capture semantic similarity between queries and documents
+D16	Dense retrieval models rely on neural encoders and vector search
+D17	Information retrieval evaluation uses precision recall and ranking metrics
+D18	Boolean search returns exact matches without ranking documents by score
+D19	BM25 improves TF IDF by saturating term frequency and normalizing length
+D20	Preprocessing pipelines apply tokenization stopword removal and stemming
+D21	Modern search engines combine inverted indexes with neural ranking models
+D22	Query expansion improves information retrieval recall on short queries
+D23	Vector space retrieval computes similarity between query and document vectors
+D24	Skip pointers accelerate postings list intersection in inverted indexes
+D25	Semantic search uses dense embeddings to find relevant documents
